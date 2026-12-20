@@ -1,0 +1,4 @@
+NAME                            READY   STATUS    RESTARTS   AGE   IP            NODE         NOMINATED NODE   READINESS GATES
+low-workload-6d78864777-kd5v6   1/1     Running   0          1s    10.244.1.29   hw5-worker   <none>           <none>
+low-workload-6d78864777-nl7mv   1/1     Running   0          1s    10.244.1.28   hw5-worker   <none>           <none>
+low-workload-6d78864777-wwjmz   1/1     Running   0          1s    10.244.1.27   hw5-worker   <none>           <none>

@@ -1,0 +1,31 @@
+13:34:22 [pairs-merge-z8vr2] merge: найдено частичных результатов: 13
+13:34:22 [pairs-merge-z8vr2]   results/k8s/parts/part-000.json: пар 3702, вакансий java 428
+13:34:22 [pairs-merge-z8vr2]   results/k8s/parts/part-001.json: пар 2816, вакансий java 416
+13:34:22 [pairs-merge-z8vr2]   results/k8s/parts/part-002.json: пар 2743, вакансий java 427
+13:34:22 [pairs-merge-z8vr2]   results/k8s/parts/part-003.json: пар 3280, вакансий java 460
+13:34:22 [pairs-merge-z8vr2]   results/k8s/parts/part-004.json: пар 2027, вакансий java 432
+13:34:22 [pairs-merge-z8vr2]   results/k8s/parts/part-005.json: пар 3621, вакансий java 748
+13:34:22 [pairs-merge-z8vr2]   results/k8s/parts/part-006.json: пар 3218, вакансий java 808
+13:34:22 [pairs-merge-z8vr2]   results/k8s/parts/part-007.json: пар 3590, вакансий java 657
+13:34:22 [pairs-merge-z8vr2]   results/k8s/parts/part-008.json: пар 3113, вакансий java 325
+13:34:22 [pairs-merge-z8vr2]   results/k8s/parts/part-009.json: пар 2338, вакансий java 357
+13:34:22 [pairs-merge-z8vr2]   results/k8s/parts/part-010.json: пар 2836, вакансий java 389
+13:34:22 [pairs-merge-z8vr2]   results/k8s/parts/part-011.json: пар 2752, вакансий java 420
+13:34:22 [pairs-merge-z8vr2]   results/k8s/parts/part-012.json: пар 2375, вакансий java 215
+13:34:23 [pairs-merge-z8vr2] итог записан: s3://hh-lake/results/k8s/skills_2.csv, 451868 байт, md5=b761dac2124c936bf0d1846cfd44167c
+13:34:23 [pairs-merge-z8vr2] статистика: {'lines': 229388, 'java': 6082, 'java_with_skills': 4077, 'pairs_emitted': 104578}; различных пар: 16579
+13:34:23 [pairs-merge-z8vr2] эталон ДЗ 3 (results/mr/skills_2.csv): 451868 байт, md5=b761dac2124c936bf0d1846cfd44167c
+13:34:23 [pairs-merge-z8vr2] СОВПАДАЕТ с ДЗ 3 побайтно
+13:34:23 [pairs-merge-z8vr2] top-10 пар навыков:
+13:34:23 [pairs-merge-z8vr2]    1.  1965  Java | Spring Framework
+13:34:23 [pairs-merge-z8vr2]    2.  1625  Java | PostgreSQL
+13:34:23 [pairs-merge-z8vr2]    3.  1112  PostgreSQL | Spring Framework
+13:34:23 [pairs-merge-z8vr2]    4.  1074  Java | SQL
+13:34:23 [pairs-merge-z8vr2]    5.   959  Git | Java
+13:34:23 [pairs-merge-z8vr2]    6.   933  Java | Spring Boot
+13:34:23 [pairs-merge-z8vr2]    7.   844  Java | Kafka
+13:34:23 [pairs-merge-z8vr2]    8.   637  Hibernate ORM | Java
+13:34:23 [pairs-merge-z8vr2]    9.   635  Git | Spring Framework
+13:34:23 [pairs-merge-z8vr2]   10.   632  Docker | Java
+13:34:23 [pairs-merge-z8vr2] top-10 совпадает с ДЗ 3
+13:34:23 [pairs-merge-z8vr2] ИТОГ по памяти: cgroup_peak=51.3 MiB, cgroup_now=51.3 MiB, cgroup_limit=512.0 MiB, rss_peak=59.4 MiB

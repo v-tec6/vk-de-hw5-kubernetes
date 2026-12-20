@@ -1,0 +1,14 @@
+NAME                   READY   STATUS      RESTARTS   AGE
+pairs-quota-0-xpb2h    0/1     Completed   0          101s
+pairs-quota-1-v27pf    0/1     Completed   0          101s
+pairs-quota-10-6wdx4   0/1     Completed   0          63s
+pairs-quota-11-27jgw   0/1     Completed   0          60s
+pairs-quota-12-j59xv   0/1     Completed   0          57s
+pairs-quota-2-6jkvb    0/1     Completed   0          72s
+pairs-quota-3-5llp5    0/1     Completed   0          72s
+pairs-quota-4-ps262    0/1     Completed   0          69s
+pairs-quota-5-rdf85    0/1     Completed   0          66s
+pairs-quota-6-w8xd9    0/1     Completed   0          69s
+pairs-quota-7-bdhwt    0/1     Completed   0          66s
+pairs-quota-8-vh62p    0/1     Completed   0          63s
+pairs-quota-9-8zkjf    0/1     Completed   0          60s

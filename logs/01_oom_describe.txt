@@ -1,0 +1,69 @@
+Name:             pairs-single-ns84j
+Namespace:        hw5
+Priority:         0
+Service Account:  default
+Node:             hw5-worker/172.19.0.2
+Start Time:       Sun, 20 Dec 2026 16:29:17 +0300
+Labels:           batch.kubernetes.io/controller-uid=1d2edf48-3222-48a8-90b2-625c4564c13e
+                  batch.kubernetes.io/job-name=pairs-single
+                  controller-uid=1d2edf48-3222-48a8-90b2-625c4564c13e
+                  job-name=pairs-single
+Annotations:      <none>
+Status:           Failed
+IP:               10.244.1.5
+IPs:
+  IP:           10.244.1.5
+Controlled By:  Job/pairs-single
+Containers:
+  pairs:
+    Container ID:  containerd://abc61efdfb046dec55a60b78820804c54fb8c9359eb2bd55e1dfe4124932a7fc
+    Image:         pairs:1
+    Image ID:      docker.io/library/import-2026-12-20@sha256:e7c5b980cd7cc71701ca8c47380463061abf9ed36de8ce6f771bce90416c0c7e
+    Port:          <none>
+    Host Port:     <none>
+    Command:
+      python
+      pairjob.py
+      count
+    State:          Terminated
+      Reason:       OOMKilled
+      Exit Code:    137
+      Started:      Sun, 20 Dec 2026 16:29:18 +0300
+      Finished:     Sun, 20 Dec 2026 16:29:18 +0300
+    Ready:          False
+    Restart Count:  0
+    Limits:
+      cpu:     1
+      memory:  64Mi
+    Requests:
+      cpu:     500m
+      memory:  64Mi
+    Environment:
+      S3_ENDPOINT:  http://rustfs:9000
+    Mounts:
+      /var/run/secrets/kubernetes.io/serviceaccount from kube-api-access-r25lc (ro)
+Conditions:
+  Type                        Status
+  PodReadyToStartContainers   False 
+  Initialized                 True 
+  Ready                       False 
+  ContainersReady             False 
+  PodScheduled                True 
+Volumes:
+  kube-api-access-r25lc:
+    Type:                    Projected (a volume that contains injected data from multiple sources)
+    TokenExpirationSeconds:  3607
+    ConfigMapName:           kube-root-ca.crt
+    Optional:                false
+    DownwardAPI:             true
+QoS Class:                   Burstable
+Node-Selectors:              <none>
+Tolerations:                 node.kubernetes.io/not-ready:NoExecute op=Exists for 300s
+                             node.kubernetes.io/unreachable:NoExecute op=Exists for 300s
+Events:
+  Type    Reason     Age   From               Message
+  ----    ------     ----  ----               -------
+  Normal  Scheduled  26s   default-scheduler  Successfully assigned hw5/pairs-single-ns84j to hw5-worker
+  Normal  Pulled     25s   kubelet            spec.containers{pairs}: Container image "pairs:1" already present on machine and can be accessed by the pod
+  Normal  Created    25s   kubelet            spec.containers{pairs}: Container created
+  Normal  Started    25s   kubelet            spec.containers{pairs}: Container started

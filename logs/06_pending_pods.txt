@@ -1,0 +1,6 @@
+NAME            READY   STATUS    RESTARTS   AGE   IP            NODE         NOMINATED NODE   READINESS GATES
+cpu-hog-7s5sz   1/1     Running   0          13s   10.244.1.24   hw5-worker   <none>           <none>
+cpu-hog-8fzvw   1/1     Running   0          13s   10.244.1.22   hw5-worker   <none>           <none>
+cpu-hog-gb4sz   1/1     Running   0          13s   10.244.1.23   hw5-worker   <none>           <none>
+cpu-hog-mm7zt   0/1     Pending   0          13s   <none>        <none>       <none>           <none>
+cpu-hog-v8489   0/1     Pending   0          13s   <none>        <none>       <none>           <none>

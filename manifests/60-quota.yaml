@@ -1,0 +1,16 @@
+# Квота пространства имён hw5-quota: суммарно 4 CPU и 2 ГиБ запросов, не более 4 подов
+apiVersion: v1
+kind: Namespace
+metadata:
+  name: hw5-quota
+---
+apiVersion: v1
+kind: ResourceQuota
+metadata:
+  name: team-quota
+  namespace: hw5-quota
+spec:
+  hard:
+    requests.cpu: "4"
+    requests.memory: 2Gi
+    pods: "4"

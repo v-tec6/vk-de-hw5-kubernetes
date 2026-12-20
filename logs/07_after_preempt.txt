@@ -1,0 +1,6 @@
+NAME                            READY   STATUS        RESTARTS   AGE     IP            NODE         NOMINATED NODE   READINESS GATES
+high-urgent                     0/1     Pending       0          10s     <none>        <none>       hw5-worker       <none>
+low-workload-6d78864777-7288p   0/1     Pending       0          10s     <none>        <none>       <none>           <none>
+low-workload-6d78864777-kd5v6   1/1     Running       0          18s     10.244.1.29   hw5-worker   <none>           <none>
+low-workload-6d78864777-nl7mv   1/1     Terminating   0          18s     10.244.1.28   hw5-worker   <none>           <none>
+low-workload-6d78864777-wwjmz   1/1     Running       0          18s     10.244.1.27   hw5-worker   <none>           <none>

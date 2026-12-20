@@ -1,0 +1,13 @@
+13:33:43 [pairs-parallel-0] ИТОГ по памяти: cgroup_peak=99.7 MiB, cgroup_now=59.2 MiB, cgroup_limit=192.0 MiB, rss_peak=106.5 MiB
+13:33:44 [pairs-parallel-1] ИТОГ по памяти: cgroup_peak=122.6 MiB, cgroup_now=74.8 MiB, cgroup_limit=192.0 MiB, rss_peak=130.0 MiB
+13:33:50 [pairs-parallel-10] ИТОГ по памяти: cgroup_peak=122.8 MiB, cgroup_now=74.7 MiB, cgroup_limit=192.0 MiB, rss_peak=130.1 MiB
+13:33:50 [pairs-parallel-11] ИТОГ по памяти: cgroup_peak=115.7 MiB, cgroup_now=74.8 MiB, cgroup_limit=192.0 MiB, rss_peak=122.1 MiB
+13:33:53 [pairs-parallel-12] ИТОГ по памяти: cgroup_peak=100.6 MiB, cgroup_now=99.2 MiB, cgroup_limit=192.0 MiB, rss_peak=106.5 MiB
+13:33:43 [pairs-parallel-2] ИТОГ по памяти: cgroup_peak=115.2 MiB, cgroup_now=74.7 MiB, cgroup_limit=192.0 MiB, rss_peak=122.2 MiB
+13:33:44 [pairs-parallel-3] ИТОГ по памяти: cgroup_peak=101.6 MiB, cgroup_now=100.6 MiB, cgroup_limit=192.0 MiB, rss_peak=108.3 MiB
+13:33:47 [pairs-parallel-4] ИТОГ по памяти: cgroup_peak=94.3 MiB, cgroup_now=91.0 MiB, cgroup_limit=192.0 MiB, rss_peak=98.3 MiB
+13:33:47 [pairs-parallel-5] ИТОГ по памяти: cgroup_peak=107.5 MiB, cgroup_now=74.9 MiB, cgroup_limit=192.0 MiB, rss_peak=114.3 MiB
+13:33:47 [pairs-parallel-6] ИТОГ по памяти: cgroup_peak=122.3 MiB, cgroup_now=74.6 MiB, cgroup_limit=192.0 MiB, rss_peak=130.3 MiB
+13:33:47 [pairs-parallel-7] ИТОГ по памяти: cgroup_peak=122.5 MiB, cgroup_now=74.6 MiB, cgroup_limit=192.0 MiB, rss_peak=130.3 MiB
+13:33:50 [pairs-parallel-8] ИТОГ по памяти: cgroup_peak=122.3 MiB, cgroup_now=75.4 MiB, cgroup_limit=192.0 MiB, rss_peak=130.2 MiB
+13:33:50 [pairs-parallel-9] ИТОГ по памяти: cgroup_peak=122.5 MiB, cgroup_now=74.4 MiB, cgroup_limit=192.0 MiB, rss_peak=130.0 MiB

@@ -1,0 +1,21 @@
+# Слияние частичных результатов и сравнение с ДЗ 3
+apiVersion: batch/v1
+kind: Job
+metadata:
+  name: pairs-merge
+  namespace: hw5
+spec:
+  backoffLimit: 0
+  template:
+    spec:
+      restartPolicy: Never
+      containers:
+        - name: merge
+          image: pairs:1
+          imagePullPolicy: IfNotPresent
+          command: ["python", "pairjob.py", "merge"]
+          env:
+            - {name: S3_ENDPOINT, value: "http://rustfs:9000"}
+          resources:
+            requests: {cpu: 250m, memory: 256Mi}
+            limits: {memory: 512Mi}

@@ -1,0 +1,23 @@
+# Три фоновых пода по 3 CPU (9 из 10 CPU узла), приоритет low-prio
+apiVersion: apps/v1
+kind: Deployment
+metadata:
+  name: low-workload
+  namespace: hw5
+spec:
+  replicas: 3
+  selector:
+    matchLabels: {app: low-workload}
+  template:
+    metadata:
+      labels: {app: low-workload}
+    spec:
+      priorityClassName: low-prio
+      containers:
+        - name: load
+          image: pairs:1
+          imagePullPolicy: IfNotPresent
+          command: ["python", "-c", "import time; time.sleep(3600)"]
+          resources:
+            requests: {cpu: "3", memory: 64Mi}
+            limits: {cpu: "3", memory: 64Mi}

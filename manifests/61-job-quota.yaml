@@ -1,0 +1,26 @@
+# Тот же расчёт в пространстве имён с квотой: 6 подов по 1.5 CPU хотят 9 CPU, а квота даёт 4
+apiVersion: batch/v1
+kind: Job
+metadata:
+  name: pairs-quota
+  namespace: hw5-quota
+spec:
+  completions: 13
+  parallelism: 6
+  completionMode: Indexed
+  backoffLimit: 6
+  template:
+    spec:
+      restartPolicy: Never
+      containers:
+        - name: pairs
+          image: pairs:1
+          imagePullPolicy: IfNotPresent
+          command: ["python", "pairjob.py", "count"]
+          env:
+            - {name: S3_ENDPOINT, value: "http://rustfs.hw5.svc.cluster.local:9000"}
+            - {name: SPLIT_MB, value: "64"}
+            - {name: OUT_PREFIX, value: "results/k8s-quota"}
+          resources:
+            requests: {cpu: 1500m, memory: 192Mi}
+            limits: {cpu: 1500m, memory: 192Mi}

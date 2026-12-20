@@ -1,0 +1,17 @@
+# Срочный под на 3 CPU: свободно только около 1 CPU, поэтому планировщик вытеснит один низкоприоритетный под
+apiVersion: v1
+kind: Pod
+metadata:
+  name: high-urgent
+  namespace: hw5
+spec:
+  priorityClassName: high-prio
+  restartPolicy: Never
+  containers:
+    - name: urgent
+      image: pairs:1
+      imagePullPolicy: IfNotPresent
+      command: ["python", "-c", "import time; print('срочная задача работает'); time.sleep(120)"]
+      resources:
+        requests: {cpu: "3", memory: 64Mi}
+        limits: {cpu: "3", memory: 64Mi}

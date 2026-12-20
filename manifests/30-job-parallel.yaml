@@ -1,0 +1,25 @@
+# Индексный Job: 13 сплитов по 64 МиБ, одновременно до 4 подов; под i считает сплит i.
+apiVersion: batch/v1
+kind: Job
+metadata:
+  name: pairs-parallel
+  namespace: hw5
+spec:
+  completions: 13
+  parallelism: 4
+  completionMode: Indexed
+  backoffLimit: 4
+  template:
+    spec:
+      restartPolicy: Never
+      containers:
+        - name: pairs
+          image: pairs:1
+          imagePullPolicy: IfNotPresent
+          command: ["python", "pairjob.py", "count"]
+          env:
+            - {name: S3_ENDPOINT, value: "http://rustfs:9000"}
+            - {name: SPLIT_MB, value: "64"}
+          resources:
+            requests: {cpu: 500m, memory: 192Mi}
+            limits: {cpu: "1", memory: 192Mi}

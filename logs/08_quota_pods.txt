@@ -1,0 +1,3 @@
+NAME                  READY   STATUS    RESTARTS   AGE
+pairs-quota-0-xpb2h   0/1     Pending   0          11s
+pairs-quota-1-v27pf   0/1     Pending   0          11s

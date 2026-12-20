@@ -1,0 +1,22 @@
+# Одиночный Job: один под читает весь файл и считает пары навыков.
+# Лимит памяти: 64Mi для демонстрации OOMKilled, 1Gi для замера пика, итоговый 192Mi (пик 125.4 МиБ + запас ~50%).
+apiVersion: batch/v1
+kind: Job
+metadata:
+  name: pairs-single
+  namespace: hw5
+spec:
+  backoffLimit: 0
+  template:
+    spec:
+      restartPolicy: Never
+      containers:
+        - name: pairs
+          image: pairs:1
+          imagePullPolicy: IfNotPresent
+          command: ["python", "pairjob.py", "count"]
+          env:
+            - {name: S3_ENDPOINT, value: "http://rustfs:9000"}
+          resources:
+            requests: {cpu: 500m, memory: 192Mi}
+            limits: {cpu: "1", memory: 192Mi}

@@ -1,0 +1,2 @@
+NAME          STATUS     COMPLETIONS   DURATION   AGE
+pairs-quota   Complete   13/13         47s        101s

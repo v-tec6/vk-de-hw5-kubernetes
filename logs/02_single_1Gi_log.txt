@@ -1,0 +1,71 @@
+13:30:25 [pairs-single-q29gm] старт (single): файл 847619384 байт, обрабатываю [0, 847619384), кусками по 16 МиБ
+13:30:25 [pairs-single-q29gm] память при старте: cgroup_peak=44.6 MiB, cgroup_now=44.6 MiB, cgroup_limit=1024.0 MiB, rss_peak=51.3 MiB
+13:30:25 [pairs-single-q29gm] кусок 1: [0, 16777216) 16 МиБ, java=115; cgroup_peak=79.3 MiB, cgroup_now=75.5 MiB, cgroup_limit=1024.0 MiB, rss_peak=86.0 MiB
+13:30:25 [pairs-single-q29gm] кусок 2: [16777216, 33554432) 15 МиБ, java=209; cgroup_peak=92.0 MiB, cgroup_now=91.8 MiB, cgroup_limit=1024.0 MiB, rss_peak=98.3 MiB
+13:30:25 [pairs-single-q29gm] кусок 3: [33554432, 50331648) 15 МиБ, java=328; cgroup_peak=93.0 MiB, cgroup_now=92.0 MiB, cgroup_limit=1024.0 MiB, rss_peak=98.4 MiB
+13:30:25 [pairs-single-q29gm] кусок 4: [50331648, 67108864) 16 МиБ, java=428; cgroup_peak=101.5 MiB, cgroup_now=100.5 MiB, cgroup_limit=1024.0 MiB, rss_peak=106.5 MiB
+13:30:25 [pairs-single-q29gm] кусок 5: [67108864, 83886080) 16 МиБ, java=525; cgroup_peak=101.5 MiB, cgroup_now=100.4 MiB, cgroup_limit=1024.0 MiB, rss_peak=106.5 MiB
+13:30:25 [pairs-single-q29gm] кусок 6: [83886080, 100663296) 16 МиБ, java=630; cgroup_peak=101.5 MiB, cgroup_now=100.2 MiB, cgroup_limit=1024.0 MiB, rss_peak=106.5 MiB
+13:30:25 [pairs-single-q29gm] кусок 7: [100663296, 117440512) 15 МиБ, java=729; cgroup_peak=101.5 MiB, cgroup_now=100.4 MiB, cgroup_limit=1024.0 MiB, rss_peak=106.6 MiB
+13:30:25 [pairs-single-q29gm] кусок 8: [117440512, 134217728) 16 МиБ, java=844; cgroup_peak=101.5 MiB, cgroup_now=100.3 MiB, cgroup_limit=1024.0 MiB, rss_peak=106.6 MiB
+13:30:25 [pairs-single-q29gm] кусок 9: [134217728, 150994944) 15 МиБ, java=956; cgroup_peak=101.5 MiB, cgroup_now=100.5 MiB, cgroup_limit=1024.0 MiB, rss_peak=106.6 MiB
+13:30:25 [pairs-single-q29gm] кусок 10: [150994944, 167772160) 16 МиБ, java=1053; cgroup_peak=124.6 MiB, cgroup_now=124.4 MiB, cgroup_limit=1024.0 MiB, rss_peak=130.7 MiB
+13:30:25 [pairs-single-q29gm] кусок 11: [167772160, 184549376) 15 МиБ, java=1168; cgroup_peak=124.6 MiB, cgroup_now=108.3 MiB, cgroup_limit=1024.0 MiB, rss_peak=130.7 MiB
+13:30:25 [pairs-single-q29gm] кусок 12: [184549376, 201326592) 15 МиБ, java=1271; cgroup_peak=124.6 MiB, cgroup_now=108.5 MiB, cgroup_limit=1024.0 MiB, rss_peak=130.7 MiB
+13:30:25 [pairs-single-q29gm] кусок 13: [201326592, 218103808) 16 МиБ, java=1398; cgroup_peak=124.6 MiB, cgroup_now=124.3 MiB, cgroup_limit=1024.0 MiB, rss_peak=130.9 MiB
+13:30:25 [pairs-single-q29gm] кусок 14: [218103808, 234881024) 15 МиБ, java=1520; cgroup_peak=124.6 MiB, cgroup_now=108.1 MiB, cgroup_limit=1024.0 MiB, rss_peak=130.9 MiB
+13:30:25 [pairs-single-q29gm] кусок 15: [234881024, 251658240) 15 МиБ, java=1624; cgroup_peak=124.6 MiB, cgroup_now=108.0 MiB, cgroup_limit=1024.0 MiB, rss_peak=130.9 MiB
+13:30:25 [pairs-single-q29gm] кусок 16: [251658240, 268435456) 15 МиБ, java=1731; cgroup_peak=124.6 MiB, cgroup_now=108.3 MiB, cgroup_limit=1024.0 MiB, rss_peak=130.9 MiB
+13:30:25 [pairs-single-q29gm] кусок 17: [268435456, 285212672) 16 МиБ, java=1836; cgroup_peak=124.6 MiB, cgroup_now=124.4 MiB, cgroup_limit=1024.0 MiB, rss_peak=130.9 MiB
+13:30:25 [pairs-single-q29gm] кусок 18: [285212672, 301989888) 15 МиБ, java=1922; cgroup_peak=124.6 MiB, cgroup_now=108.6 MiB, cgroup_limit=1024.0 MiB, rss_peak=130.9 MiB
+13:30:26 [pairs-single-q29gm] кусок 19: [301989888, 318767104) 15 МиБ, java=2057; cgroup_peak=124.6 MiB, cgroup_now=108.4 MiB, cgroup_limit=1024.0 MiB, rss_peak=130.9 MiB
+13:30:26 [pairs-single-q29gm] кусок 20: [318767104, 335544320) 16 МиБ, java=2163; cgroup_peak=124.6 MiB, cgroup_now=124.5 MiB, cgroup_limit=1024.0 MiB, rss_peak=130.9 MiB
+13:30:26 [pairs-single-q29gm] кусок 21: [335544320, 352321536) 15 МиБ, java=2322; cgroup_peak=124.6 MiB, cgroup_now=108.7 MiB, cgroup_limit=1024.0 MiB, rss_peak=130.9 MiB
+13:30:26 [pairs-single-q29gm] кусок 22: [352321536, 369098752) 16 МиБ, java=2507; cgroup_peak=124.7 MiB, cgroup_now=124.7 MiB, cgroup_limit=1024.0 MiB, rss_peak=131.1 MiB
+13:30:26 [pairs-single-q29gm] кусок 23: [369098752, 385875968) 15 МиБ, java=2705; cgroup_peak=124.7 MiB, cgroup_now=108.7 MiB, cgroup_limit=1024.0 MiB, rss_peak=131.1 MiB
+13:30:26 [pairs-single-q29gm] кусок 24: [385875968, 402653184) 15 МиБ, java=2911; cgroup_peak=124.7 MiB, cgroup_now=109.1 MiB, cgroup_limit=1024.0 MiB, rss_peak=131.1 MiB
+13:30:26 [pairs-single-q29gm] кусок 25: [402653184, 419430400) 15 МиБ, java=3096; cgroup_peak=124.7 MiB, cgroup_now=108.9 MiB, cgroup_limit=1024.0 MiB, rss_peak=131.1 MiB
+13:30:26 [pairs-single-q29gm] кусок 26: [419430400, 436207616) 15 МиБ, java=3297; cgroup_peak=124.7 MiB, cgroup_now=109.0 MiB, cgroup_limit=1024.0 MiB, rss_peak=131.1 MiB
+13:30:26 [pairs-single-q29gm] кусок 27: [436207616, 452984832) 16 МиБ, java=3511; cgroup_peak=125.4 MiB, cgroup_now=125.4 MiB, cgroup_limit=1024.0 MiB, rss_peak=131.2 MiB
+13:30:26 [pairs-single-q29gm] кусок 28: [452984832, 469762048) 15 МиБ, java=3719; cgroup_peak=125.4 MiB, cgroup_now=109.1 MiB, cgroup_limit=1024.0 MiB, rss_peak=131.2 MiB
+13:30:26 [pairs-single-q29gm] кусок 29: [469762048, 486539264) 15 МиБ, java=3959; cgroup_peak=125.4 MiB, cgroup_now=109.0 MiB, cgroup_limit=1024.0 MiB, rss_peak=131.2 MiB
+13:30:26 [pairs-single-q29gm] кусок 30: [486539264, 503316480) 16 МиБ, java=4172; cgroup_peak=125.4 MiB, cgroup_now=116.7 MiB, cgroup_limit=1024.0 MiB, rss_peak=131.2 MiB
+13:30:26 [pairs-single-q29gm] кусок 31: [503316480, 520093696) 15 МиБ, java=4286; cgroup_peak=125.4 MiB, cgroup_now=116.8 MiB, cgroup_limit=1024.0 MiB, rss_peak=131.2 MiB
+13:30:26 [pairs-single-q29gm] кусок 32: [520093696, 536870912) 16 МиБ, java=4376; cgroup_peak=125.4 MiB, cgroup_now=117.2 MiB, cgroup_limit=1024.0 MiB, rss_peak=131.2 MiB
+13:30:26 [pairs-single-q29gm] кусок 33: [536870912, 553648128) 16 МиБ, java=4451; cgroup_peak=125.4 MiB, cgroup_now=117.7 MiB, cgroup_limit=1024.0 MiB, rss_peak=131.2 MiB
+13:30:26 [pairs-single-q29gm] кусок 34: [553648128, 570425344) 15 МиБ, java=4542; cgroup_peak=125.4 MiB, cgroup_now=117.1 MiB, cgroup_limit=1024.0 MiB, rss_peak=131.2 MiB
+13:30:26 [pairs-single-q29gm] кусок 35: [570425344, 587202560) 16 МиБ, java=4626; cgroup_peak=125.4 MiB, cgroup_now=117.2 MiB, cgroup_limit=1024.0 MiB, rss_peak=131.2 MiB
+13:30:26 [pairs-single-q29gm] кусок 36: [587202560, 603979776) 15 МиБ, java=4701; cgroup_peak=125.4 MiB, cgroup_now=117.1 MiB, cgroup_limit=1024.0 MiB, rss_peak=131.2 MiB
+13:30:26 [pairs-single-q29gm] кусок 37: [603979776, 620756992) 15 МиБ, java=4790; cgroup_peak=125.4 MiB, cgroup_now=117.3 MiB, cgroup_limit=1024.0 MiB, rss_peak=131.2 MiB
+13:30:26 [pairs-single-q29gm] кусок 38: [620756992, 637534208) 16 МиБ, java=4861; cgroup_peak=125.4 MiB, cgroup_now=117.8 MiB, cgroup_limit=1024.0 MiB, rss_peak=131.2 MiB
+13:30:26 [pairs-single-q29gm] кусок 39: [637534208, 654311424) 15 МиБ, java=4943; cgroup_peak=125.4 MiB, cgroup_now=117.7 MiB, cgroup_limit=1024.0 MiB, rss_peak=131.2 MiB
+13:30:26 [pairs-single-q29gm] кусок 40: [654311424, 671088640) 16 МиБ, java=5058; cgroup_peak=125.4 MiB, cgroup_now=117.8 MiB, cgroup_limit=1024.0 MiB, rss_peak=131.2 MiB
+13:30:26 [pairs-single-q29gm] кусок 41: [671088640, 687865856) 16 МиБ, java=5147; cgroup_peak=125.4 MiB, cgroup_now=117.4 MiB, cgroup_limit=1024.0 MiB, rss_peak=131.2 MiB
+13:30:26 [pairs-single-q29gm] кусок 42: [687865856, 704643072) 16 МиБ, java=5252; cgroup_peak=125.4 MiB, cgroup_now=117.1 MiB, cgroup_limit=1024.0 MiB, rss_peak=131.2 MiB
+13:30:26 [pairs-single-q29gm] кусок 43: [704643072, 721420288) 16 МиБ, java=5343; cgroup_peak=125.4 MiB, cgroup_now=117.2 MiB, cgroup_limit=1024.0 MiB, rss_peak=131.2 MiB
+13:30:27 [pairs-single-q29gm] кусок 44: [721420288, 738197504) 15 МиБ, java=5447; cgroup_peak=125.4 MiB, cgroup_now=117.2 MiB, cgroup_limit=1024.0 MiB, rss_peak=131.2 MiB
+13:30:27 [pairs-single-q29gm] кусок 45: [738197504, 754974720) 15 МиБ, java=5541; cgroup_peak=125.4 MiB, cgroup_now=117.3 MiB, cgroup_limit=1024.0 MiB, rss_peak=131.2 MiB
+13:30:27 [pairs-single-q29gm] кусок 46: [754974720, 771751936) 16 МиБ, java=5641; cgroup_peak=125.4 MiB, cgroup_now=117.4 MiB, cgroup_limit=1024.0 MiB, rss_peak=131.2 MiB
+13:30:27 [pairs-single-q29gm] кусок 47: [771751936, 788529152) 15 МиБ, java=5756; cgroup_peak=125.4 MiB, cgroup_now=117.4 MiB, cgroup_limit=1024.0 MiB, rss_peak=131.2 MiB
+13:30:27 [pairs-single-q29gm] кусок 48: [788529152, 805306368) 15 МиБ, java=5867; cgroup_peak=125.4 MiB, cgroup_now=117.2 MiB, cgroup_limit=1024.0 MiB, rss_peak=131.2 MiB
+13:30:27 [pairs-single-q29gm] кусок 49: [805306368, 822083584) 16 МиБ, java=5947; cgroup_peak=125.4 MiB, cgroup_now=117.4 MiB, cgroup_limit=1024.0 MiB, rss_peak=131.2 MiB
+13:30:27 [pairs-single-q29gm] кусок 50: [822083584, 838860800) 16 МиБ, java=6048; cgroup_peak=125.4 MiB, cgroup_now=117.3 MiB, cgroup_limit=1024.0 MiB, rss_peak=131.2 MiB
+13:30:27 [pairs-single-q29gm] кусок 51: [838860800, 847619384) 8 МиБ, java=6082; cgroup_peak=125.4 MiB, cgroup_now=85.5 MiB, cgroup_limit=1024.0 MiB, rss_peak=131.2 MiB
+13:30:27 [pairs-single-q29gm] расчёт закончен за 2.2 с
+13:30:27 [pairs-single-q29gm] итог записан: s3://hh-lake/results/k8s/single/skills_2.csv, 451868 байт, md5=b761dac2124c936bf0d1846cfd44167c
+13:30:27 [pairs-single-q29gm] статистика: {'lines': 229388, 'java': 6082, 'java_with_skills': 4077, 'pairs_emitted': 104578}; различных пар: 16579
+13:30:27 [pairs-single-q29gm] эталон ДЗ 3 (results/mr/skills_2.csv): 451868 байт, md5=b761dac2124c936bf0d1846cfd44167c
+13:30:27 [pairs-single-q29gm] СОВПАДАЕТ с ДЗ 3 побайтно
+13:30:27 [pairs-single-q29gm] top-10 пар навыков:
+13:30:27 [pairs-single-q29gm]    1.  1965  Java | Spring Framework
+13:30:27 [pairs-single-q29gm]    2.  1625  Java | PostgreSQL
+13:30:27 [pairs-single-q29gm]    3.  1112  PostgreSQL | Spring Framework
+13:30:27 [pairs-single-q29gm]    4.  1074  Java | SQL
+13:30:27 [pairs-single-q29gm]    5.   959  Git | Java
+13:30:27 [pairs-single-q29gm]    6.   933  Java | Spring Boot
+13:30:27 [pairs-single-q29gm]    7.   844  Java | Kafka
+13:30:27 [pairs-single-q29gm]    8.   637  Hibernate ORM | Java
+13:30:27 [pairs-single-q29gm]    9.   635  Git | Spring Framework
+13:30:27 [pairs-single-q29gm]   10.   632  Docker | Java
+13:30:27 [pairs-single-q29gm] top-10 совпадает с ДЗ 3
+13:30:27 [pairs-single-q29gm] ИТОГ по памяти: cgroup_peak=125.4 MiB, cgroup_now=88.3 MiB, cgroup_limit=1024.0 MiB, rss_peak=131.2 MiB

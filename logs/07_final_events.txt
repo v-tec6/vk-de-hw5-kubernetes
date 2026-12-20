@@ -1,0 +1,10 @@
+81s         Normal    Scheduled               pod/low-workload-6d78864777-wwjmz    Successfully assigned hw5/low-workload-6d78864777-wwjmz to hw5-worker
+81s         Normal    Scheduled               pod/low-workload-6d78864777-nl7mv    Successfully assigned hw5/low-workload-6d78864777-nl7mv to hw5-worker
+81s         Normal    Scheduled               pod/low-workload-6d78864777-kd5v6    Successfully assigned hw5/low-workload-6d78864777-kd5v6 to hw5-worker
+80s         Normal    Started                 pod/low-workload-6d78864777-kd5v6    Container started
+80s         Normal    Started                 pod/low-workload-6d78864777-wwjmz    Container started
+80s         Normal    Started                 pod/low-workload-6d78864777-nl7mv    Container started
+73s         Warning   FailedScheduling        pod/high-urgent                      0/2 nodes are available: 1 Insufficient cpu, 1 node(s) had untolerated taint(s). preemption: found a potential placement for pod on node hw5-worker, preempting 1 victims
+43s         Warning   FailedScheduling        pod/low-workload-6d78864777-7288p    0/2 nodes are available: 1 Insufficient cpu, 1 node(s) had untolerated taint(s). preemption: 0/2 nodes are available: 1 Insufficient cpu, 1 Preemption is not helpful for scheduling.
+43s         Normal    Started                 pod/high-urgent                      Container started
+43s         Normal    Scheduled               pod/high-urgent                      Successfully assigned hw5/high-urgent to hw5-worker

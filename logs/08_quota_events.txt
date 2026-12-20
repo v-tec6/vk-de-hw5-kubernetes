@@ -1,0 +1,3 @@
+11s         Warning   FailedCreate       job/pairs-quota           Error creating: pods "pairs-quota-2-dm8md" is forbidden: exceeded quota: team-quota, requested: requests.cpu=1500m, used: requests.cpu=3, limited: requests.cpu=4
+10s         Warning   FailedCreate       job/pairs-quota           Error creating: pods "pairs-quota-2-mrqf4" is forbidden: exceeded quota: team-quota, requested: requests.cpu=1500m, used: requests.cpu=3, limited: requests.cpu=4
+8s          Warning   FailedCreate       job/pairs-quota           Error creating: pods "pairs-quota-2-xd4qj" is forbidden: exceeded quota: team-quota, requested: requests.cpu=1500m, used: requests.cpu=3, limited: requests.cpu=4

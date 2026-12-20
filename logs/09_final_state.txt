@@ -1,0 +1,32 @@
+NAME                          READY   STATUS      RESTARTS   AGE
+pod/pairs-merge-z8vr2         0/1     Completed   0          12m
+pod/pairs-parallel-0-lnt8r    0/1     Completed   0          13m
+pod/pairs-parallel-1-x72vk    0/1     Completed   0          13m
+pod/pairs-parallel-10-gxfmk   0/1     Completed   0          13m
+pod/pairs-parallel-11-nm2pb   0/1     Completed   0          13m
+pod/pairs-parallel-12-mb6dv   0/1     Completed   0          13m
+pod/pairs-parallel-2-cp76f    0/1     Completed   0          13m
+pod/pairs-parallel-3-s2drz    0/1     Completed   0          13m
+pod/pairs-parallel-4-fmv7l    0/1     Completed   0          13m
+pod/pairs-parallel-5-rzgtv    0/1     Completed   0          13m
+pod/pairs-parallel-6-9dgbv    0/1     Completed   0          13m
+pod/pairs-parallel-7-hnfvx    0/1     Completed   0          13m
+pod/pairs-parallel-8-5ndt8    0/1     Completed   0          13m
+pod/pairs-parallel-9-6z6gt    0/1     Completed   0          13m
+pod/rustfs-645f655cc5-44vnt   1/1     Running     0          24m
+
+NAME             TYPE        CLUSTER-IP      EXTERNAL-IP   PORT(S)    AGE
+service/rustfs   ClusterIP   10.96.245.147   <none>        9000/TCP   24m
+
+NAME                     READY   UP-TO-DATE   AVAILABLE   AGE
+deployment.apps/rustfs   1/1     1            1           24m
+
+NAME                                DESIRED   CURRENT   READY   AGE
+replicaset.apps/rustfs-645f655cc5   1         1         1       24m
+
+NAME                       STATUS     COMPLETIONS   DURATION   AGE
+job.batch/pairs-merge      Complete   1/1           3s         12m
+job.batch/pairs-parallel   Complete   13/13         13s        13m
+
+NAME                                STATUS   VOLUME                                     CAPACITY   ACCESS MODES   STORAGECLASS   VOLUMEATTRIBUTESCLASS   AGE
+persistentvolumeclaim/rustfs-data   Bound    pvc-d2513014-d1b0-4bd3-9c2d-6b84234988dd   5Gi        RWO            standard       <unset>                 24m

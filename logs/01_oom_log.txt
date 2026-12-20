@@ -1,0 +1,2 @@
+13:29:18 [pairs-single-ns84j] старт (single): файл 847619384 байт, обрабатываю [0, 847619384), кусками по 16 МиБ
+13:29:18 [pairs-single-ns84j] память при старте: cgroup_peak=45.2 MiB, cgroup_now=45.2 MiB, cgroup_limit=64.0 MiB, rss_peak=51.3 MiB

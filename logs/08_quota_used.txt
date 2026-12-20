@@ -1,0 +1,7 @@
+Name:            team-quota
+Namespace:       hw5-quota
+Resource         Used   Hard
+--------         ----   ----
+pods             2      4
+requests.cpu     3      4
+requests.memory  384Mi  2Gi

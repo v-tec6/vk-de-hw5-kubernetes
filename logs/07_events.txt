@@ -1,0 +1,6 @@
+7m          Warning   FailedScheduling        pod/cpu-hog-mm7zt                    0/2 nodes are available: 1 Insufficient cpu, 1 node(s) had untolerated taint(s). preemption: 0/2 nodes are available: 1 No preemption victims found for incoming pod, 1 Preemption is not helpful for scheduling.
+5m28s       Warning   FailedScheduling        pod/cpu-hog-v8489                    0/2 nodes are available: 1 Insufficient cpu, 1 node(s) had untolerated taint(s). preemption: 0/2 nodes are available: 1 No preemption victims found for incoming pod, 1 Preemption is not helpful for scheduling.
+10s         Warning   FailedScheduling        pod/low-workload-6d78864777-7288p    0/2 nodes are available: 1 Insufficient cpu, 1 node(s) had untolerated taint(s). preemption: 0/2 nodes are available: 1 Insufficient cpu, 1 Preemption is not helpful for scheduling.
+10s         Normal    Killing                 pod/low-workload-6d78864777-nl7mv    Stopping container load
+10s         Normal    Preempted               pod/low-workload-6d78864777-nl7mv    Preempted by pod fa5374b8-b58a-464f-b41a-0eed5c960e7a on node hw5-worker
+10s         Warning   FailedScheduling        pod/high-urgent                      0/2 nodes are available: 1 Insufficient cpu, 1 node(s) had untolerated taint(s). preemption: found a potential placement for pod on node hw5-worker, preempting 1 victims
